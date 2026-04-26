@@ -1,0 +1,87 @@
+/* ═══════════════════════════════════════════════════════════
+   DEEP OCEAN THEME — Crypto Hunter
+   Poppins everywhere · Cyan #00d4ff · Navy #020917
+═══════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Orbitron:wght@400;600;700;900&family=Space+Mono:wght@400;700&display=swap');
+
+/* ── Apply Poppins universally ──────────────────────────── */
+*, *::before, *::after {
+  font-family: 'Poppins', sans-serif !important;
+  box-sizing: border-box;
+}
+
+:root {
+  --ocean-bg:      #020917;
+  --ocean-surface: #071428;
+  --ocean-card:    #0a1f3d;
+  --ocean-border:  rgba(0,212,255,0.15);
+  --ocean-cyan:    #00d4ff;
+  --ocean-blue:    #0066ff;
+  --ocean-green:   #00f5a0;
+  --ocean-red:     #ff4d6d;
+  --ocean-gold:    #ffd60a;
+  --text-primary:  #e0f4ff;
+  --text-muted:    rgba(180,220,255,0.45);
+}
+
+body {
+  background: var(--ocean-bg) !important;
+  color: var(--text-primary) !important;
+  margin: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar       { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--ocean-bg); }
+::-webkit-scrollbar-thumb { background: rgba(0,212,255,0.25); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ocean-cyan); }
+
+/* ── Global Animations ──────────────────────────────────── */
+@keyframes ocean-glow {
+  0%,100% { box-shadow:0 0 10px rgba(0,212,255,0.3),0 0 30px rgba(0,212,255,0.1); }
+  50%      { box-shadow:0 0 22px rgba(0,212,255,0.65),0 0 60px rgba(0,212,255,0.22); }
+}
+@keyframes ocean-pulse {
+  0%,100% { border-color:rgba(0,212,255,0.12); }
+  50%      { border-color:rgba(0,212,255,0.4);  }
+}
+@keyframes ocean-float {
+  0%,100% { transform:translateY(0); }
+  50%      { transform:translateY(-8px); }
+}
+@keyframes slide-in-up {
+  from { opacity:0; transform:translateY(20px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+@keyframes shimmer {
+  0%,100% { opacity:0.5; }
+  50%      { opacity:1; }
+}
+@keyframes blink-dot {
+  0%,100% { opacity:1; box-shadow:0 0 6px var(--ocean-green); }
+  50%      { opacity:0.3; }
+}
+@keyframes stat-glow {
+  0%,100% { border-color:rgba(0,212,255,0.1); }
+  50%      { border-color:rgba(0,212,255,0.35); }
+}
+@keyframes scan {
+  0%   { top:0%; }
+  100% { top:100%; }
+}
+
+/* ── MUI overrides ──────────────────────────────────────── */
+.MuiTypography-root,
+.MuiButton-root,
+.MuiTableCell-root,
+.MuiMenuItem-root,
+.MuiInputBase-root,
+.MuiPaginationItem-root {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+/* Dark MUI selects / menus */
+.MuiMenu-paper { background: #071428 !important; }
+.MuiMenuItem-root { color: #e0f4ff !important; }
+.MuiMenuItem-root:hover { background: rgba(0,212,255,0.08) !important; }
